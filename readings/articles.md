@@ -17,6 +17,7 @@ In-depth blog posts, essays, and tutorials on software engineering topics.
 | [Is Design Dead?](https://martinfowler.com/articles/designDead.html) | Martin Fowler | Design & Agile | Explores how evolutionary design works in Agile contexts — reconciles upfront design with iterative development. |
 | [The Twelve-Factor App](https://12factor.net/) | Adam Wiggins (Heroku) | Architecture | Methodology for building modern, scalable web applications. Directly applicable to SE projects. |
 | [Things You Should Never Do, Part I](https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/) | Joel Spolsky | Design Decisions | Classic essay on why rewriting code from scratch is almost always a mistake. |
+| [IRCTC Tatkal system design](https://onelatency.com/system-design/irctc-tatkal-booking) | OneLatency | Architecture | Works through a rush students know: how many bookings a second, why more servers don't fix it, and how to sell the last berth only once. |
 
 ## Engineering Practices
 
